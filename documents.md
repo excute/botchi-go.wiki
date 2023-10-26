@@ -1,0 +1,2 @@
+- Go wrapper: [DiscordGo](https://github.com/bwmarrin/discordgo)
+- Project layout: [Standard Go Project Layout](https://github.com/golang-standards/project-layout)
